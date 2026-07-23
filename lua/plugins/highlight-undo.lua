@@ -5,7 +5,13 @@ return {
     vim.api.nvim_create_autocmd("TextYankPost", {
       pattern = "*",
       callback = function(opts)
-        vim.highlight.on_yank({ higroup = "HighlightUndo", timeout = 200 })
+        vim.hl.hl_op({ higroup = "HighlightUndo", timeout = 200 })
+      end,
+    })
+    vim.api.nvim_create_autocmd("TextPutPost", {
+      pattern = "*",
+      callback = function(opts)
+        vim.hl.hl_op({ higroup = "HighlightUndo", timeout = 200 })
       end,
     })
   end,
