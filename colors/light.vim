@@ -1,6 +1,6 @@
 " Vim color file
 " Name: light
-" A vibrant light theme
+" A warm light theme; palette matches Herdr's focus-paper and kitty's light theme
 
 hi clear
 if exists("syntax_on")
@@ -9,24 +9,24 @@ endif
 let g:colors_name = "light"
 
 " GUI color definitions
-let s:gui00 = "#000000"
-let s:gui01 = "#B33333"
-let s:gui02 = "#36A168"
-let s:gui03 = "#B58900"
-let s:gui04 = "#3366ff"
-let s:gui05 = "#6056a5"
-let s:gui06 = "#00aaaa"
-let s:gui07 = "#bbbbbb"
-let s:gui08 = "#444444"
-let s:gui09 = "#CC3333"
-let s:gui0A = "#3DAE6E"
-let s:gui0B = "#B58900"
-let s:gui0C = "#4477ff"
-let s:gui0D = "#7066b5"
-let s:gui0E = "#00bbbb"
-let s:gui0F = "#ffffff"
-let s:guiBG = "#ffffff"
-let s:guiFG = "#000000"
+let s:gui00 = "#2a2925"
+let s:gui01 = "#c4433f"
+let s:gui02 = "#3d8a4f"
+let s:gui03 = "#b07514"
+let s:gui04 = "#3a68c9"
+let s:gui05 = "#8657c8"
+let s:gui06 = "#1d8b80"
+let s:gui07 = "#a39e93"
+let s:gui08 = "#5e5a52"
+let s:gui09 = "#d9574f"
+let s:gui0A = "#4fa463"
+let s:gui0B = "#c98a1f"
+let s:gui0C = "#5b8def"
+let s:gui0D = "#7a55b8"
+let s:gui0E = "#22a99a"
+let s:gui0F = "#fbfaf7"
+let s:guiBG = "#f7f5f0"
+let s:guiFG = "#2a2925"
 " Terminal color definitions
 let s:cterm00 = "00"
 let s:cterm01 = "31"
@@ -75,18 +75,18 @@ call <sid>hi("LineNr", s:gui07, "", s:cterm07, "", "", "")
 call <sid>hi("SignColumn", s:gui07, s:guiBG, s:cterm07, "NONE", "", "")
 call <sid>hi("Comment", s:gui07, "", s:cterm07, "", "", "")
 call <sid>hi("VertSplit", s:gui07, s:guiBG, s:cterm07, "NONE", "", "")
-call <sid>hi("StatusLine", s:guiFG, s:gui07, s:cterm00, s:cterm07, "NONE", "")
+call <sid>hi("StatusLine", s:guiFG, "#e3ded2", s:cterm00, s:cterm07, "NONE", "")
 call <sid>hi("StatusLineNC", s:gui07, s:guiBG, s:cterm07, "NONE", "NONE", "")
 call <sid>hi("Cursor", s:guiBG, s:guiFG, "NONE", "NONE", "", "")
-call <sid>hi("CursorLine", "", "#e6e6f2", "", "254", "NONE", "")
-call <sid>hi("CursorLineNr", s:guiFG, "#e6e6f2", s:cterm00, "254", "NONE", "")
-call <sid>hi("CursorColumn", "", "#e6e6f2", "", "254", "", "")
-call <sid>hi("ColorColumn", "", "#e6e6f2", "", "254", "", "")
-call <sid>hi("Visual", "", "#e6e6f2", "", "254", "", "")
+call <sid>hi("CursorLine", "", "#ece8df", "", "254", "NONE", "")
+call <sid>hi("CursorLineNr", s:guiFG, "#ece8df", s:cterm00, "254", "NONE", "")
+call <sid>hi("CursorColumn", "", "#ece8df", "", "254", "", "")
+call <sid>hi("ColorColumn", "", "#ece8df", "", "254", "", "")
+call <sid>hi("Visual", "", "#dcd5c4", "", "254", "", "")
 call <sid>hi("Search", s:guiBG, s:gui03, s:cterm00, s:cterm03, "", "")
 call <sid>hi("IncSearch", s:guiBG, s:gui03, s:cterm00, s:cterm03, "NONE", "")
-call <sid>hi("Pmenu", s:guiFG, s:guiBG, s:cterm00, "254", "", "")
-call <sid>hi("PmenuSel", s:gui0D, s:gui0F, s:cterm00, s:cterm04, "", "")
+call <sid>hi("Pmenu", s:guiFG, "#efece5", s:cterm00, "254", "", "")
+call <sid>hi("PmenuSel", s:guiFG, "#e3ded2", s:cterm00, s:cterm04, "", "")
 
 " Syntax highlighting
 call <sid>hi("Constant", s:gui02, "", s:cterm02, "", "", "")
@@ -125,7 +125,7 @@ call <sid>hi("DiffDelete", s:gui01, s:guiBG, s:cterm01, "NONE", "", "")
 call <sid>hi("DiffText", s:gui04, s:guiBG, s:cterm04, "NONE", "", "")
 
 highlight! NormalFloat guibg=NONE
-highlight! FloatBorder guibg=NONE guifg=#505050
+highlight! FloatBorder guibg=NONE guifg=#cbc4b4
 
 highlight! link BlinkCmpMenu NormalFloat
 highlight! link BlinkCmpMenuBorder FloatBorder
@@ -176,17 +176,17 @@ highlight! BlinkCmpKindOperator guibg=NONE guifg=#af5f5f
 highlight! BlinkCmpKindTypeParameter guibg=NONE guifg=#5f87af
 
 " Yellow group (for files, folders)
-highlight! BlinkCmpKindFile guibg=NONE guifg=#ffffaf
-highlight! BlinkCmpKindFolder guibg=NONE guifg=#ffffaf
+highlight! BlinkCmpKindFile guibg=NONE guifg=#b07514
+highlight! BlinkCmpKindFolder guibg=NONE guifg=#b07514
 
 " Medium gray group (for references, colors)
 highlight! BlinkCmpKindReference guibg=NONE guifg=#6c6c6c
 highlight! BlinkCmpKindColor guibg=NONE guifg=#6c6c6c
 
-highlight! MiniIndentscopeSymbol guifg=#bbbbbb
+highlight! MiniIndentscopeSymbol guifg=#cbc4b4
 
-highlight! WinSeparator guifg=#bbbbbb
-highlight! FzfLuaBorder guifg=#bbbbbb
+highlight! WinSeparator guifg=#e0dacd
+highlight! FzfLuaBorder guifg=#cbc4b4
 
 " Delete functions
 delf <sid>hi
